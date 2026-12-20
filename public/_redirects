@@ -1,1 +1,4 @@
-/*  /index.html  200
+# Site fermé le 20/12/2026 : toutes les adresses affichent la page d'attente.
+# Pour rouvrir le site : supprimer la ligne « attente » et retirer le # de la ligne « index ».
+/*  /attente.html  200!
+# /*  /index.html  200

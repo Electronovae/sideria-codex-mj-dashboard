@@ -1,5 +1,8 @@
 /index.html
   Cache-Control: no-cache, no-store, must-revalidate
 
+/attente.html
+  Cache-Control: no-cache, no-store, must-revalidate
+
 /*
   X-Frame-Options: SAMEORIGIN
